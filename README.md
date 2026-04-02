@@ -1,6 +1,6 @@
 # InterSig Lab
 
-Research and verification tools developed by the Interpretive Signals Group.
+Research and verification tools developed by Interpretive Signal Group.
 
 ## Focus Areas
 
@@ -16,8 +16,9 @@ Tracing signals. Verifying sources.
 
 ## Organization
 
-Interpretive Signals Group (InterSig)
+Interpretive Signal Group (InterSig)
 Independent OSINT Verification Practice
+Founded 2026
 
 ---
 
